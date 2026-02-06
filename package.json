@@ -1,0 +1,19 @@
+{
+  "name": "com.transistorsoft.repro",
+  "displayName": "TSLogRepro",
+  "version": "1.0.0",
+  "description": "Minimal Cordova app to reproduce TSLog SubstituteLogger crash on Android SDK 35",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": ["cordova", "background-geolocation", "repro"],
+  "author": "",
+  "license": "Apache-2.0",
+  "devDependencies": {
+    "cordova-android": "^13.0.0"
+  },
+  "cordova": {
+    "platforms": []
+  }
+}

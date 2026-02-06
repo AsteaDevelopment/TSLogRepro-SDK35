@@ -1,0 +1,23 @@
+<?xml version='1.0' encoding='utf-8'?>
+<widget id="com.transistorsoft.repro" version="1.0.0" xmlns="http://www.w3.org/ns/widgets" xmlns:cdv="http://cordova.apache.org/ns/1.0">
+    <name>TSLogRepro</name>
+    <description>Minimal Cordova app to reproduce TSLog SubstituteLogger crash on Android SDK 35</description>
+    <author href="https://transistorsoft.com">TransistorSoft</author>
+    <content src="index.html" />
+    <allow-intent href="http://*/*" />
+    <allow-intent href="https://*/*" />
+
+    <plugin name="cordova-background-geolocation" spec="github:transistorsoft/cordova-background-geolocation#4.17.6">
+        <variable name="LICENSE" value="YOUR_LICENSE_KEY_HERE" />
+        <variable name="GOOGLE_API_VERSION" value="21.1.0" />
+        <variable name="APPCOMPAT_VERSION" value="27.+" />
+        <variable name="LOCATION_ALWAYS_AND_WHEN_IN_USE_USAGE_DESCRIPTION" value="Repro" />
+        <variable name="LOCATION_ALWAYS_USAGE_DESCRIPTION" value="Repro" />
+        <variable name="LOCATION_WHEN_IN_USE_USAGE_DESCRIPTION" value="Repro" />
+    </plugin>
+    <platform name="android">
+        <preference name="android-minSdkVersion" value="21" />
+        <preference name="android-compileSdkVersion" value="35" />
+        <preference name="android-targetSdkVersion" value="35" />
+    </platform>
+</widget>

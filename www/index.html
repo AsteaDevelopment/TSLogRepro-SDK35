@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>TSLog Repro</title>
+</head>
+<body>
+    <h1>TSLog SDK35 Repro</h1>
+    <p>Kill this app from recents, then relaunch to trigger SubstituteLogger crash.</p>
+    <pre id="log"></pre>
+    <script src="cordova.js"></script>
+    <script>
+        function log(msg) {
+            var el = document.getElementById('log');
+            el.textContent = (el.textContent || '') + msg + '\n';
+        }
+        document.addEventListener('deviceready', function() {
+            log('deviceready');
+            if (window.BackgroundGeolocation) {
+                window.BackgroundGeolocation.ready({ reset: false }, function(state) {
+                    log('BackgroundGeolocation.ready OK');
+                }, function(err) {
+                    log('BackgroundGeolocation.ready ERR: ' + JSON.stringify(err));
+                });
+            } else {
+                log('BackgroundGeolocation not found');
+            }
+        }, false);
+    </script>
+</body>
+</html>
